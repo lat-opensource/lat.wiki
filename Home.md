@@ -1,6 +1,6 @@
 # 🧠 LAT Wiki 首页
 
-欢迎来到 **LATX (LoongArch Architecture Translator)** 项目的 Wiki！
+欢迎来到 **LAT (LoongArch Architecture Translator)** 项目的 Wiki！
 
 LAT 是一个面向 LoongArch 平台的二进制翻译器，用于在 LoongArch 上运行来自其他架构的应用程序。本 Wiki 提供关于 LAT 的原理、使用方式、调试方法和开发指南，帮助用户深入理解并有效使用本项目。
 
