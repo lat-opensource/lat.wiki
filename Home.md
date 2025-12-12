@@ -48,7 +48,7 @@ LAT 是一个面向 LoongArch 平台的二进制翻译器，用于在 LoongArch 
 
 > 面向开发者与贡献者的技术分类文档
 
-- [调试与问题定位指南](./调试与问题定位指南.md)
+- [调试与问题定位指南](https://github.com/lat-opensource/lat/wiki/%E8%B0%83%E8%AF%95%E4%B8%8E%E9%97%AE%E9%A2%98%E5%AE%9A%E4%BD%8D%E6%8C%87%E5%8D%97)
 
 还需要什么文档？也许可以听听大家的声音。
 
@@ -69,7 +69,7 @@ LAT 欢迎社区参与。以下文档将指导你如何参与开发：
 - 代码结构说明（TODO）
 - 开发环境建议与依赖（TODO）
 - 如何参与 Issue / PR（TODO）
-- [Commit 规范](./COMMIT_CONVENTION.md)（编码风格遵循 QEMU）
+- [Commit 规范](https://github.com/lat-opensource/lat/wiki/LAT-Git-%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83)（编码风格遵循 QEMU）
 
 ---
 
