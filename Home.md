@@ -10,7 +10,7 @@ LAT 是一个面向 LoongArch 平台的二进制翻译器，用于在 LoongArch 
 
 > 如果你是第一次接触 LAT，从这里开始：
 
-- 调试与问题定位指南（TODO）
+- [调试与问题定位指南](./调试与问题定位指南.md)
 - 编译与运行（TODO）
 - 常见问题 FAQ（TODO）
 
@@ -70,7 +70,7 @@ LAT 欢迎社区参与。以下文档将指导你如何参与开发：
 - 代码结构说明（TODO）
 - 开发环境建议与依赖（TODO）
 - 如何参与 Issue / PR（TODO）
-- [Commit 规范与编码风格](./COMMIT_CONVENTION.md)
+- [Commit 规范](./COMMIT_CONVENTION.md)（编码风格遵循 QEMU）
 
 ---
 
@@ -85,15 +85,16 @@ LAT 欢迎社区参与。以下文档将指导你如何参与开发：
 
 - LoongArch 相关公开文档 （TODO）
 - Loongson ABI 文档  （TODO）
-- QEMU / Unicorn / Box64 等相关项目 （TODO）
+- QEMU / Box64 等相关项目 （TODO）
 
 ---
 
 ## 📫 社区与支持
 
-- 技术讨论与提问：请使用 GitHub Issues  
-- 贡献讨论：GitHub Pull Requests  
-- 若你在调试中遇到无法定位的问题，欢迎提交 Issue（需附复现信息）
+- **问题反馈**：请通过 Issues  
+- **技术交流**：请通过 Discussions  
+- **代码贡献**：欢迎通过 Pull Requests  
+- **高优先级问题**：请在 Issue 中添加详细复现信息，维护者会尽快处理
 
 ---
 
