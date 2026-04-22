@@ -10,7 +10,7 @@ LAT 是一个面向 LoongArch 平台的二进制翻译器，用于在 LoongArch 
 
 > 如果你是第一次接触 LAT，从这里开始：
 
-- 编译与运行（TODO）
+- [编译与运行](https://github.com/lat-opensource/lat/wiki/编译与运行.md "编译与运行")
 - [调试与问题定位指南](https://github.com/lat-opensource/lat/wiki/%E8%B0%83%E8%AF%95%E4%B8%8E%E9%97%AE%E9%A2%98%E5%AE%9A%E4%BD%8D%E6%8C%87%E5%8D%97)
 - 常见问题 FAQ（TODO）
 
