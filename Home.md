@@ -1,100 +1,48 @@
-# 🧠 LAT Wiki 首页
+# LAT Wiki
 
-欢迎来到 **LAT (LoongArch Architecture Translator)** 项目的 Wiki！
+[English index](Home-English)
 
-LAT 是一个面向 LoongArch 平台的二进制翻译器，用于在 LoongArch 上运行来自其他架构的应用程序。本 Wiki 提供关于 LAT 的原理、使用方式、调试方法和开发指南，帮助用户深入理解并有效使用本项目。
+LATX（LoongArch Architecture Translator for x86）即龙芯 x86 架构转译器，是
+一个面向 LoongArch 架构的高性能用户级二进制翻译器，用于在龙架构系统上高效地
+运行 32/64 位 x86 应用程序。
 
----
+## 第一次使用
 
-## 🚀 快速导航（Quick Navigation）
+1. 先阅读主仓库 [README](https://github.com/lat-opensource/lat)，确认主机架构、
+   指令集扩展和 ABI 满足要求。
+2. 按[编译、安装和运行](编译与运行)完成构建、安装和静态程序验证。
+3. 运行动态链接程序或 Wine 前，准备与程序匹配的 x86 guest 运行时。
+4. 遇到问题先查[常见问题](常见问题-FAQ)，需要进一步归因时再使用
+   [调试与问题定位指南](调试与问题定位指南)。
 
-> 如果你是第一次接触 LAT，从这里开始：
+## 用户文档
 
-- [编译与运行](https://github.com/lat-opensource/lat/wiki/%E7%BC%96%E8%AF%91%E4%B8%8E%E8%BF%90%E8%A1%8C)
-- [调试与问题定位指南](https://github.com/lat-opensource/lat/wiki/%E8%B0%83%E8%AF%95%E4%B8%8E%E9%97%AE%E9%A2%98%E5%AE%9A%E4%BD%8D%E6%8C%87%E5%8D%97)
-- 常见问题 FAQ（TODO）
+- [编译、安装和运行](编译与运行)：安装 LATX、验证 binfmt、准备 runtime 和
+  Wine、升级与卸载。
+- [配置与环境变量](配置与环境变量)：配置优先级、常用入口和唯一参考文档。
+- [常见问题](常见问题-FAQ)：缺库、AVX、浮点、TSO、SIGSEGV 等高频问题。
+- [调试与问题定位指南](调试与问题定位指南)：面向需要继续定位问题的用户和
+  开发者。
 
----
+## 开发者文档
 
-## 📘 项目简介（Overview）
+- [代码结构](代码结构)：LATX 主要目录、模块职责和常见修改入口。
+- [Git 提交规范](LAT-Git-提交规范)
+- [贡献指南](https://github.com/lat-opensource/lat/blob/master/CONTRIBUTING.md)
+- [Commit Convention](https://github.com/lat-opensource/lat/blob/master/COMMIT_CONVENTION.md)
 
-- **LAT 是什么？它能做什么？**  
-  LAT 负责在 LoongArch 平台上运行来自其他 CPU 架构的二进制程序，通过动态二进制翻译技术实时生成可执行代码，并将动态生成的指令缓存成静态文件，提高后续运行效率。
+## 相关项目与资料
 
-- **特点：**
-  - 面向 LoongArch 优化的翻译流程  
-  - 关注兼容性、稳定性与工程可落地性  
-  - 强调调试方法与问题归因  
-  - 支持 OS 等平台差异、系统调用、内存模型等多方面的兼容处理
+- [LoongArch Documentation](https://loongson.github.io/LoongArch-Documentation/)
+- [QEMU](https://www.qemu.org/)
+- [box64](https://github.com/ptitSeb/box64)
+- [LoongArch memory-model-config](https://github.com/lat-opensource/memory-model-config)
 
-- **典型工作流程：**  
-  Fetch → Decode → Translate → Optimize → Execute → Cache
+## 获取帮助
 
-更多内容将逐步完善。
-
----
-
-## 🛠️ 使用指南（User Guide）
-
-用户相关文档将随着功能完善逐步开放：
-
-- 运行参数与示例（TODO）
-
-
-
----
-
-## 🔍 深入理解 LAT（Technical Deep Dive）
-
-> 面向开发者与贡献者的技术分类文档
-
-- [调试与问题定位指南](https://github.com/lat-opensource/lat/wiki/%E8%B0%83%E8%AF%95%E4%B8%8E%E9%97%AE%E9%A2%98%E5%AE%9A%E4%BD%8D%E6%8C%87%E5%8D%97)
-
-还需要什么文档？也许可以听听大家的声音。
-
----
-
-## 🧩 指令集支持情况（ISA Support）
-
-- 支持程度矩阵（TODO）
-- 未支持指令收集（TODO）
-- 指令语义验证方法（TODO）
-
----
-
-## 🤝 贡献指南（For Contributors）
-
-LAT 欢迎社区参与。以下文档将指导你如何参与开发：
-
-- 代码结构说明（TODO）
-- 开发环境建议与依赖（TODO）
-- 如何参与 Issue / PR（TODO）
-- [Commit 规范](https://github.com/lat-opensource/lat/wiki/LAT-Git-%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83)（编码风格遵循 QEMU）
-
----
-
-## 📝 项目版本与发布（Releases）
-
-- 发布/里程碑策略（TODO）
-- 回归测试（TODO）
-
----
-
-## 📚 外部资源（References）
-
-- LoongArch 相关公开文档 （TODO）
-- Loongson ABI 文档  （TODO）
-- QEMU / Box64 等相关项目 （TODO）
-
----
-
-## 📫 社区与支持
-
-- **问题反馈**：请通过 Issues  
-- **技术交流**：请通过 Discussions  
-- **代码贡献**：欢迎通过 Pull Requests  
-- **高优先级问题**：请在 Issue 中添加详细复现信息，维护者会尽快处理
-
----
-
-LAT 项目仍在迭代中，Wiki 将持续补充完善。欢迎贡献文档、调试经验和改进建议！
+- 可复现的缺陷和兼容性问题：提交
+  [Issue](https://github.com/lat-opensource/lat/issues)。
+- 使用讨论、方案交流和经验分享：使用
+  [Discussions](https://github.com/lat-opensource/lat/discussions)。
+- 提交问题时请附上 LATX 版本、宿主 ABI 和页大小、guest 文件类型、运行时信息、
+  完整命令及错误输出；[常见问题](常见问题-FAQ)提供了检查清单。
