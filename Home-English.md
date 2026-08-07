@@ -13,14 +13,12 @@ validation, guest runtimes, AVX support, and configuration.
 
 ## Wiki guides
 
-The detailed Wiki guides are currently maintained in Chinese:
-
-- [Build, installation, guest runtimes, and Wine](编译与运行)
-- [Configuration and environment variables](配置与环境变量)
-- [Frequently asked questions](常见问题-FAQ)
-- [Troubleshooting](调试与问题定位指南)
-- [Source tree guide](代码结构)
-- [Git commit convention](LAT-Git-提交规范)
+- [Build, installation, guest runtimes, and Wine](Build-and-Run)
+- [Configuration and environment variables](Configuration)
+- [Frequently asked questions](FAQ)
+- [Troubleshooting](Troubleshooting)
+- [Source tree guide](Code-Structure)
+- [Git commit convention](Git-Commit-Convention)
 
 For help, open an [Issue](https://github.com/lat-opensource/lat/issues) with the
 diagnostic details listed in the FAQ, or use
